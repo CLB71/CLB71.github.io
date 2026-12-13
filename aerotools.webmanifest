@@ -1,0 +1,30 @@
+{
+ "name": "AeroTools by CLB Consulting",
+ "short_name": "AeroTools",
+ "description": "Preliminary design calculators for light aircraft",
+ "start_url": "/aerotools.html",
+ "scope": "/aerotools.html",
+ "display": "standalone",
+ "background_color": "#0F131A",
+ "theme_color": "#0F131A",
+ "icons": [
+  {
+   "src": "aerotools-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "aerotools-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "aerotools-icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
